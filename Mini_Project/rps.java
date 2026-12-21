@@ -20,7 +20,7 @@ public class rps{
             System.out.println("Draw");
            
         }
-        else if(usr.equals("rock")&&com.equals("scissor")||(usr.equals("scissor")&& com.equals("paper"))){
+        else if(usr.equals("rock")&&com.equals("scissor")||(usr.equals("scissor")&& com.equals("paper"))||usr.equals("paper")&& com.equals("rock")){
             System.out.println("You Won The Game.");
 
         }
